@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>$NOSMOKING 🚭 - Sister of $SHIPS</title>
+  <meta name="description" content="$NOSMOKING on SUI. Hype but no promises. Just $NOSMOKING. Sister project of $SHIPS">
+  <style>
+    body{background:#0A1A2F;color:#fff;font-family:Arial;text-align:center;padding:50px}
+    h1{color:#D4AF37;font-size:3rem}
+    .btn{padding:14px 30px;background:#D4AF37;color:#0A1A2F;border-radius:8px;text-decoration:none;font-weight:bold}
+  </style>
+</head>
+<body>
+  <h1>$NOSMOKING 🚭</h1>
+  <p>Hype but no promises. Just $NOSMOKING.</p>
+  <p>Sister ship of <b>$SHIPS</b> ⚓</p>
+  <p>Built on SUI | Launch: MovePump</p>
+  <br>
+  <a href="https://t.me/nosmokingsui" class="btn">Join Telegram</a>
+  <a href="https://shipsofficial.com" class="btn">Back to $SHIPS</a>
+  <p style="margin-top:40px;color:#888">CA: TBA</p>
+</body>
+</html>
